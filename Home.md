@@ -45,10 +45,17 @@ If you like to live dangerously, you can find the latest build at the following 
 Now you are ready to flash the files you just downloaded. The command below uses `esptool.py` to do just that:
 
 ```
-$ esptool.py write_flash 0x1000 firmware.bin
+$ esptool.py write_flash 0x00001000 firmware.bin
+$ esptool.py write_flash 0x00290000 spiffs.bin
 ```
 
-You are done! Make sure to set up your Ugo-ESP32 by pressing and holding both button 1 and 4.
+**WARNING**: flashing the `spiffs.bin` image will overwrite whatever configuration you already had for your Ugo-ESP32.
+
+## Configure your Ugo-ESP32
+
+You are done! You can now press any button, and the Ugo-ESP32 should enter configuration mode.
+
+Just connect to the WiFi network created by your Ugo-ESP32, e.g. `Ugo_123ABC` and fill in your network details and other options.
 
 # Credits
 
